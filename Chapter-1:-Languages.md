@@ -66,10 +66,12 @@ Now we can really do some programming! High-level languages are where it's at. :
 
 There are hundreds of different high-level languages, and they offer all sorts of different features that you can explore once you've learned the basics. There is one distinction that's important, though, and that is the distinction between compiled and interpreted languages.
 
-### Compiled vs. Interpreted Languages
+### Compiled or Interpreted?
 
 **Compiled languages** are a little bit like assembly language, because you write your program first and then give it to another program called a compiler, which turns it into machine code. You can then run your program on any computer that understands those instructions. Compiled programs run very fast, because they are already in machine code. The processor simply has to read the instructions in order, and execute them! Some examples of compiled languages are C, C++, and Java.
 
 **Interpreted languages** are a bit different. You still write your program first, but instead of compiling it, you just hang on to it. Whenever you want to run it, you give it to another program called an interpreter, and the interpreter runs your program. Interpreted languages usually run a bit slower, since the interpreter is reading the program each time it runs. You also need two things to run your program: the program, and the interpreter. The cool part about interpreted languages is that you can also type things directly into the interpreter, which makes it easy to test things out and learn new things. Some examples of interpreted languages are JavaScript, TypeScript, Perl, and Python.
 
 ### Conclusion
+
+Phew! That's a lot of information, but it's really good to know the basics before jumping in. You can always come back to this section to refresh your memory, if you see a word you remember learning but can't remember what it meant.
