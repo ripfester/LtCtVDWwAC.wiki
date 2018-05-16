@@ -75,3 +75,5 @@ There are hundreds of different high-level languages, and they offer all sorts o
 ### Conclusion
 
 Phew! That's a lot of information, but it's really good to know the basics before jumping in. You can always come back to this section to refresh your memory, if you see a word you remember learning but can't remember what it meant.
+
+In the next chapter, we're going to get right down to it and start learning a high-level language: Python.
