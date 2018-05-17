@@ -47,7 +47,7 @@ or
 
 > Go get that glass of water and dump it on your head.
 
-That is the difference between assembly language and **high-level languages**. A high-level language is a layer between you and the CPU, so that you don't have to describe exactly what has to happen inside the computer, you just describe what you want to see it do. The program we looked at above, to add two numbers, might look like this in a high-level language:
+That is the difference between assembly language and **high-level languages**. A high-level language is a layer between you and the CPU. This way, you don't have to describe exactly what has to happen inside the computer; you just describe what you want to see it do. The program we looked at above, to add two numbers, might look like this in a high-level language:
 
 ```
         ans = a + b
@@ -68,12 +68,12 @@ There are hundreds of different high-level languages, and they offer all sorts o
 
 ### Compiled or Interpreted?
 
-**Compiled languages** are a little bit like assembly language, because you write your program first and then give it to another program called a compiler, which turns it into machine code. You can then run your program on any computer that understands those instructions. Compiled programs run very fast, because they are already in machine code. The processor simply has to read the instructions in order, and execute them! Some examples of compiled languages are C, C++, and Java.
+**Compiled languages** are a little bit like assembly language. You write your program first and then give it to another program (called a compiler) which turns it into machine code. You can then run your program on any computer that understands those instructions. Compiled programs run very fast, because they are already in machine code. The processor simply has to read the instructions and execute them in order! Some examples of compiled languages are C, C++, and Java.
 
-**Interpreted languages** are a bit different. You still write your program first, but instead of compiling it, you just hang on to it. Whenever you want to run it, you give it to another program called an interpreter, and the interpreter runs your program. Interpreted languages usually run a bit slower, since the interpreter is reading the program each time it runs. You also need two things to run your program: the program, and the interpreter. The cool part about interpreted languages is that you can also type things directly into the interpreter, which makes it easy to test things out and learn new things. Some examples of interpreted languages are JavaScript, TypeScript, Perl, and Python.
+**Interpreted languages** are a bit different. You still write your program first, but instead of compiling it you just hang on to it. You give it to another program (called an interpreter) *each time you want to run it*, and the interpreter runs your program. Interpreted languages usually run a bit slower, since the interpreter is reading the program each time it runs. You also need two things to run your program: the program, and the interpreter. The cool part about interpreted languages is that you can also interact with the interpreter, which makes it easy to test things out and learn new things. Some examples of interpreted languages are JavaScript, TypeScript, Perl, and Python.
 
 ### Conclusion
 
-Phew! That's a lot of information, but it's really good to know the basics before jumping in. You can always come back to this section to refresh your memory, if you see a word you remember learning but can't remember what it meant.
+Phew! That's a lot of information, but it's really good to know the basics before jumping in. You can always come back to this section to refresh your memory if you see a word you remember learning but can't remember what it meant.
 
-In the next chapter, we're going to get right down to it and start learning a high-level language: Python.
+In the next chapter, we're going to get right down to it and start learning a high-level, interpreted language.
