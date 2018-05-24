@@ -1,1 +1,3 @@
-LtCtVDWwAC is Copyright (C) 2018 Todd Harris. But, you know, knowledge should be free and it's a public repo.
+LtCtVDWwAC is Copyright (C) 2018 Todd Harris.
+
+On the other hand, you know, knowledge should be free. Plus it's a public repository.
