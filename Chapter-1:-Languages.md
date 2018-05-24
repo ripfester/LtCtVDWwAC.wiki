@@ -4,7 +4,7 @@ Before you dive in to the world of coding, a short term for computer programming
 
 ### The CPU
 
-In the center of all the action inside the computer, there’s a piece called the **CPU**. CPU stands for "central processing unit"; or just "processor" for short. The CPU is often called the brain of the computer. It has one job, which is to execute instructions that are written by the programmer. What kind of instructions? Well, CPU instructions are usually simple things like adding numbers together, subtracting numbers, or comparing one number to another. CPUs can also temporarily remember numbers, by storing them in a **register**. A register is a special slot inside the CPU where it can temporarily store a number. CPUs usually have a small number of these, around 10-20.
+In the center of all the action inside the computer, there’s a piece called the **CPU**. CPU stands for "central processing unit"; or just "processor" for short. The CPU is often called the brain of the computer. It has one job, which is to execute instructions that are written by the programmer. What kind of instructions? Well, CPU instructions are usually simple things like adding numbers together, subtracting numbers, or comparing one number to another. CPUs can also temporarily remember numbers, by storing them in a **register**, which is just a fancy word for "place to store a number". CPUs usually have a small number of registers, around 10-20; the reason they are important is that most of the other instructions (like adding and comparing) can often only work with numbers that have been temporarily stored in registers.
 
 ### Machine Code
 
@@ -14,7 +14,11 @@ CPU instructions are encoded using only ones and zeros, which is called **machin
 ```
 This tells the CPU to store the number `1` in register number 0. Number 0? Yep! In computers, things are almost always numbered starting with 0, so register number 0 is the first register.
 
-Machine code is pretty easy to read, right? :x: Not if you're human! Writing machine code ain't no way to go through life, son/daughter.
+Machine code is pretty easy to read, right?
+
+:x:
+
+Not if you're human! Writing machine code ain't no way to go through life, son/daughter.
 
 ### Assembly Language
 
@@ -33,7 +37,11 @@ To do more interesting things, you just give the CPU more instructions. For exam
         mov [edi], ax
 ```
 
-It will put two numbers from memory into registers, add them together, then put the answer back into memory. That's not too bad, right? :x: Not only is it still kinda weird and hard to understand, but it's also pretty far from being a useful program. There's no code there to do things like ask the person sitting at the computer which numbers they want to add, or tell them what the answer was. Those are kind of important! It turns out that doing things like that is *really hard* in assembly language, and it would take *waaaaay* more instructions. :snail:
+It will put two numbers from memory into registers, add them together, then put the answer back into memory. That's not too bad, right?
+
+:x:
+
+Not only is it still kinda weird and hard to understand, but it's also pretty far from being a useful program. There's no code there to do things like ask the person sitting at the computer which numbers they want to add, or tell them what the answer was. Those are kind of important! It turns out that doing things like that is *really hard* in assembly language, and it would take *waaaaay* more instructions. :snail:
 
 Sheesh! Programming sucks, right? If all we had was assembly language, I would have to agree with that statement. Luckily, a lot of other people using assembly language thought that very same thing, and they came up with something better (a lot of better things, in fact).
 
@@ -53,7 +61,7 @@ That is the difference between assembly language and **high-level languages**. A
         ans = a + b
 ```
 
-Simple! In fact, if we wanted to make it do that other stuff we talked about---like asking the person sitting at the computer for two numbers, and telling them the answer---we only need to add 3 more lines (you don't need to know what all this means):
+Simple! In fact, if we wanted to make it do that other stuff we talked about&mdash;like asking the person sitting at the computer for two numbers, and telling them the answer&mdash;we only need to add 3 more lines (you don't need to know what all this means):
 
 ```
         a = int(input('Type the first number: '))
