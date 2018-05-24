@@ -1,1 +1,1 @@
-Go left
+LtCtVDWwAC is Copyright (C) 2018 Todd Harris. But, you know, knowledge should be free and it's a public repo.
