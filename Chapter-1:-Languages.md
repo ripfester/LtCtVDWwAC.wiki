@@ -4,11 +4,11 @@ Before you dive in to the world of coding, a short term for computer programming
 
 ### The CPU
 
-In the center of all the action inside the computer, there’s a piece called the **CPU**. CPU stands for "central processing unit"; or just "processor" for short. The CPU is often called the brain of the computer. It has one job, which is to execute instructions that are written by the programmer. What kind of instructions? Well, CPU instructions are usually simple things like adding numbers together, subtracting numbers, or comparing one number to another. CPUs can also temporarily remember numbers, by storing them in a **register**, which is just a fancy word for "place to store a number". CPUs usually have a small number of registers, around 10-20; the reason they are important is that most of the other instructions (like adding and comparing) can often only work with numbers that have been temporarily stored in registers.
+In the center of all the action inside the computer, there’s a piece called the [[CPU|Glossary#CPU]]. CPU stands for "central processing unit"; or just "processor" for short. The CPU is often called the brain of the computer. It has one job, which is to execute instructions that are written by the programmer. What kind of instructions? Well, CPU instructions are usually simple things like adding numbers together, subtracting numbers, or comparing one number to another. CPUs can also temporarily remember numbers, by storing them in a [[register|Glossary#register]], which is just a fancy word for "place to store a number". CPUs usually have a small number of registers, around 10-20; the reason they are important is that most of the other instructions (like adding and comparing) can often only work with numbers that have been temporarily stored in registers.
 
 ### Machine Code
 
-CPU instructions are encoded using only ones and zeros, which is called **machine code**. Here’s an example of machine code:
+CPU instructions are encoded using only ones and zeros, which is called [[machine code|Glossary#machine-code]]. Here’s an example of machine code:
 ```
         10001011000001100000000000000001
 ```
@@ -22,7 +22,7 @@ Not if you're human! Writing machine code ain't no way to go through life, son/d
 
 ### Assembly Language
 
-In order to make it easier for humans to tell the CPU what to do, **assembly language** was invented. Assembly language is just another way to write CPU instructions, but it is much easier to understand. All you do is write your instructions in assembly language, give them to another program called an assembler, and the assembler translates your instructions into machine code! The instruction we saw in machine code can be written like this in assembly language:
+In order to make it easier for humans to tell the CPU what to do, [[assembly language|Glossary#assembly-language]] was invented. Assembly language is just another way to write CPU instructions, but it is much easier to understand. All you do is write your instructions in assembly language, give them to another program called an assembler, and the assembler translates your instructions into machine code! The instruction we saw in machine code can be written like this in assembly language:
 ```
         mov ax, 1
 ```
@@ -55,7 +55,7 @@ or
 
 > Go get that glass of water and dump it on your head.
 
-That is the difference between assembly language and **high-level languages**. A high-level language is a layer between you and the CPU. This way, you don't have to describe exactly what has to happen inside the computer; you just describe what you want to see it do. The program we looked at above, to add two numbers, might look like this in a high-level language:
+That is the difference between assembly language and [[high-level languages|Glossary#high-level-language]]. A high-level language is a layer between you and the CPU. This way, you don't have to describe exactly what has to happen inside the computer; you just describe what you want to see it do. The program we looked at above, to add two numbers, might look like this in a high-level language:
 
 ```
         ans = a + b
@@ -76,9 +76,9 @@ There are hundreds of different high-level languages, and they offer all sorts o
 
 ### Compiled or Interpreted?
 
-**Compiled languages** are a little bit like assembly language. You write your program first and then give it to another program (called a compiler) which turns it into machine code. You can then run your program on any computer that understands those instructions. Compiled programs run very fast, because they are already in machine code. The processor simply has to read the instructions and execute them in order! Some examples of compiled languages are C, C++, and Java.
+[[Compiled languages|Glossary#compiled-language]] are a little bit like assembly language. You write your program first and then give it to another program (called a compiler) which turns it into machine code. You can then run your program on any computer that understands those instructions. Compiled programs run very fast, because they are already in machine code. The processor simply has to read the instructions and execute them in order! Some examples of compiled languages are C/C++, and Java.
 
-**Interpreted languages** are a bit different. You still write your program first, but instead of compiling it you just hang on to it. You give it to another program (called an interpreter) *each time you want to run it*, and the interpreter runs your program. Interpreted languages usually run a bit slower, since the interpreter is reading the program each time it runs. You also need two things to run your program: the program, and the interpreter. The cool part about interpreted languages is that you can also interact with the interpreter, which makes it easy to test things out and learn new things. Some examples of interpreted languages are JavaScript, TypeScript, Perl, and Python.
+[[Interpreted languages|Glossary#interpreted-language]] are a bit different. You still write your program first, but instead of compiling it you just hang on to it. You give it to another program (called an interpreter) *each time you want to run it*, and the interpreter runs your program. Interpreted languages usually run a bit slower, since the interpreter is reading the program each time it runs. You also need two things to run your program: the program, and the interpreter. The cool part about interpreted languages is that you can also interact with the interpreter, which makes it easy to test things out and learn new things. Some examples of interpreted languages are JavaScript/TypeScript, Perl, and Python.
 
 ### Conclusion
 
