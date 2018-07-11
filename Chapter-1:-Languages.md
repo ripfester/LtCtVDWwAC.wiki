@@ -1,13 +1,3 @@
-<div>
-  <span>
-    [[<< Previous Chapter|Home]]
-  </span>
-  ||
-  <span class="align-right">
-    [[Next Chapter >>|Chapter 2: Python]]
-  </span>
-</div>
-
 ### Introduction
 
 Before you dive in to the world of coding, a short term for computer programming, it’s good to learn a little bit about how computers work and what programming really is. This might seem like a bunch of extra information at first, but knowing a little bit about how the computer works inside will help you to understand a lot of things about how programming languages work.
