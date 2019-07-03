@@ -1,36 +1,24 @@
 ### Introduction
 
-Python is an [[interpreted|Glossary#interpreted-language]] [[high-level|Glossary#high-level-language]] language. This makes it a great language to learn with, because it's easy to do complicated things and because you can interact with the interpreter. In fact, in the beginning that's all we'll do: talk to the interpreter and ask it questions, to get a feel for how programming works. But first, we have to install Python.
+Python is an [[interpreted|Glossary#interpreted-language]] [[high-level language|Glossary#high-level-language]]. This makes it a great language to learn with, because it's easy to do complicated things and because you can interact with the interpreter. In fact, in the beginning that's all we'll do: talk to the interpreter and ask it questions, to get a feel for how programming works. But first, we have to install Python.
 
 ### Installing Python
 
-I've been calling Python a language (because it is), but "python" is also the name of the Python interpreter, which is a program you can run just like Chrome or Minecraft. In order to run your own programs, you have to have the interpreter. We're going to use a program called **Mu** (pronounced like the sound a kitten makes), which you should now get from [the Mu download page](https://codewith.mu/en/download). It's ok, I'll wait. 😸
+I've been calling Python a language (because it is), but "python" is also the name of the Python interpreter, which is a program you can run just like Chrome or Minecraft. In order to run your own programs, you have to have the interpreter. We're going to use a program called **Mu** (pronounced like the sound a kitten makes), which you should now get from [the Mu download page](https://codewith.mu/en/download). It's ok, I'll wait. 😸 When you run Mu, it will ask you what kind of project you want. Select **Python 3**, and you'll find yourself at an empty window that says "Write you code here :-)". We'll do that soon, but first I want to introduce you to something called the [[REPL|Glossary#REPL]].
 
 ### The REPL
 
+[[REPL|Glossary#REPL]] (pronounced like "repple") stands for "Read-Eval-Print Loop", and it's a special mode that the most interpreters have that lets you experiment in the language without actually writing a program. Think of it as a conversation with the interpreter: it waits patiently for you to type something for it to *Read*, which it them *Eval*uates (processes). After your statement is evaluated, the interpreter will *Print* the result and begin waiting again--making a *Loop*.
 
+Go ahead and click on REPL at the top of the Mu window (it has a keyboard icon), and at the bottom you will see the interpreter fire up. It will print some information like the Python version, date that the interpreter was built, and more. The part we are interested in right now is where it says `In [1]:` with a blinking cursor. The interpreter is listening... let's type our first Python [[statement|Glossary#statement]]! Go ahead and type your favorite number in at the prompt, and hit Enter (this tells the interpreter that you're done typing), and see what happens. My favorite number is 7, so here goes:
 
-### The CPU
-
-In the center of all the action inside the computer, there’s a piece called the **CPU**. CPU stands for "central processing unit"; or just "processor" for short. The CPU is often called the brain of the computer. It has one job, which is to execute instructions that are written by the programmer. What kind of instructions? Well, CPU instructions are usually simple things like adding numbers together, subtracting numbers, or comparing one number to another. CPUs can also temporarily remember numbers, by storing them in a **register**, which is just a fancy word for "place to store a number". CPUs usually have a small number of registers, around 10-20; the reason they are important is that most of the other instructions (like adding and comparing) can often only work with numbers that have been temporarily stored in registers.
-
-### Machine Code
-
-CPU instructions are encoded using only ones and zeros, which is called **machine code**. Here’s an example of machine code:
 ```
-        10001011000001100000000000000001
+In [1]: 7
+Out[1]: 7
 ```
-This tells the CPU to store the number `1` in register number 0. Number 0? Yep! In computers, things are almost always numbered starting with 0, so register number 0 is the first register.
 
-Machine code is pretty easy to read, right?
+**HOW AMAZING IS THAT?!** I mean, you typed a number, and with the *massive computing power* at your fingertips, the computer **amazingly** printed your number right back at you! 🤣 Ok, maybe it's not that amazing... but what happened?
 
-:x:
+### Statements
 
-Not if you're human! Writing machine code ain't no way to go through life, son/daughter.
-
-### Assembly Language
-
-In order to make it easier for humans to tell the CPU what to do, **assembly language** was invented. Assembly language is just another way to write CPU instructions, but it is much easier to understand. All you do is write your instructions in assembly language, give them to another program called an assembler, and the assembler translates your instructions into machine code! The instruction we saw in machine code can be written like this in assembly language:
-```
-        mov ax, 1
-```
+A [[statement|Glossary#statement]] is a single chunk of instruction that makes the language do something. If that sounds vague, it's because it kind of is: statements are the basic unit of the language (like a sentence in English). Believe it or not, `7` is a statement in Python! It doesn't *really* do anything, but it *does* have a [[result|Glossary#result]]. Actually, in Python all statements have a result. After you type a statement into the REPL and the interpreter processes it, what it prints out is its result. So, not only is `7` a statement, but we know what its result is too! It's... uh... `7`. 🙄 Ok, maybe that's pretty obvious.
