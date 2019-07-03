@@ -4,7 +4,7 @@ Python is an [[interpreted|Glossary#interpreted-language]] [[high-level|Glossary
 
 ### Installing Python
 
-I've been calling Python a language (because it is), but "python" is also the name of the Python interpreter, which is a program you can run (just like Chrome or Minecraft). In order to run your own programs, you have to have access to the interpreter.
+I've been calling Python a language (because it is), but "python" is also the name of the Python interpreter, which is a program you can run just like Chrome or Minecraft. In order to run your own programs, you have to have the interpreter. We're going to use a program called **Mu** (pronounced like the sound a kitten makes), which you should now get from [the Mu download page](https://codewith.mu/en/download). It's ok, I'll wait. 😸
 
 ### The REPL
 
