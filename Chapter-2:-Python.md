@@ -35,4 +35,4 @@ Cool! You could have figured that one out on your own, but now we know that Pyth
 
 ### Conclusion
 
-Phew, that was a lot to cover in one chapter! You went all the way from "knowing what a language is" to writing actual Python statements. Pat yourself on the back, and make sure to ask for a cookie from your nearest adult in the whiniest voice possible. You've earned it! When you're ready, let's look at some more details about typing things in [[Chapter 3: Interpreters are Picky]].
+Phew, that was a lot to cover in one chapter! You went all the way from "knowing what a language is" to writing actual Python statements. Pat yourself on the back, and make sure to ask for a cookie from your nearest adult in the whiniest voice possible. You've earned it! When you're ready, let's look at some more details about typing things in [[Chapter 3: Interpreters Are Picky]].
