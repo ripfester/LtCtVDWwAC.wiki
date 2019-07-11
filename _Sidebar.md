@@ -2,4 +2,5 @@
 * [[Chapter 1: Languages]]
 * [[Chapter 2: Python]]
 * [[Chapter 3: Interpreters Are Picky]]
+* [[Chapter 4: Types]]
 * [[Glossary]]
