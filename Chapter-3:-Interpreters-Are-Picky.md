@@ -36,7 +36,7 @@ In [1]: 5+(
 
 Here the interpreter is telling you, "Hey buddy! You didn't finish your statement!" This is a little different from a syntax error, and can happen if you type a special kind of statement that is allowed to take up more than one line. In this case, it's because there's an open parenthesis but no close parenthesis. Usually the interpreter expects you to finish your statement on one line, but if your statement has things inside of parentheses you are allowed to put a new line inside of them (there are other cases too, but for now we'll just talk about parentheses).
 
-Well then! Looks like our statement isn't finished, and what we type next will determine how the interpreter responds. If we type `)`, then the interpreter will know our statement is finished but we'll get a syntax error since `5+()` still doesn't make sense. On the other hand, if we type `5)` then we've actually made a valid math expression: `5+(5)`, and we know what the answer should be:
+Well then! Looks like our statement isn't finished, and what we type next will determine how the interpreter responds. If we type `+)`, then the interpreter will know our statement is finished but we'll get a syntax error since `5+(+)` still doesn't make sense. On the other hand, if we type `5)` then we've actually made a valid math expression: `5+(5)`, and we know what the answer should be:
 
 ```
 In [1]: 5+(
